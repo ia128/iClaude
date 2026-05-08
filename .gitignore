@@ -1,0 +1,40 @@
+# Virtual environments
+.venv/
+venv/
+env/
+pytorch-gpu/
+
+# Datasets / large artifacts
+sifenlei/
+sifenlei.zip
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Claude Code local state
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Model weights / checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
